@@ -1,0 +1,22 @@
+src-tauri/src/main.rs
+  h_0d2b7dea709e7c 49-51
+src/_Checklist/pages/Page1.tsx
+  h_0d2b7dea709e7c 119,153
+src/textData.json
+  h_0d2b7dea709e7c 29,656,1265,1901,2528
+src/utils/init.ts
+  h_0d2b7dea709e7c 143,145-154
+src/utils/pathsep.ts
+  h_0d2b7dea709e7c 37-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b5b3ab9284bfe8df949eedf1945ee497d995011",
+  "prompts": {},
+  "humans": {
+    "h_0d2b7dea709e7c": {
+      "author": "Wolfkid200444 <32025746+Wolfkid200444@users.noreply.github.com>"
+    }
+  }
+}
